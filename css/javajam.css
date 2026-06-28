@@ -1,0 +1,87 @@
+/* Styles for the body */
+body {
+    background-color:  #FCEBB6: /* Set background color */
+    background-image:  url(../image/fadedroad50.jpg); /* Set background image */
+    background-repeat:  no-repeat: /* Prevent background image from repeating */
+    background-size: Cover; /* Cover the entier element with the background image */
+    background-attachment: fixed; /* Fix the background position */
+    color: #221811; /* Set text color */
+    font-family: Tahoma, Arial, sans-serif; /* Define font family */
+}
+/* Styles for the Wrapper */
+#Wrapper {
+	background-color: #FEFAEB; /* Set background color */
+	margin-left: auto; /* Center the element horizontally */
+	margin-right: auto; /* Center the element horozontally */
+	width: 80%; /*Set width to 80% of the parent container */
+	min-width: 900px; /* Set minimum width */
+	max-width: 1280px; /* Set maximum width */
+	box-shadow: 3px 3px 3px #676767; /* Add box shadow */
+}
+/* Styles for the Header */
+header {
+	background-color: #D2B48C; /* Set backgroubd color */
+	color: #8C3826; /* Set text color */
+	text-align: center; /* Align text to center */
+	padding-top: 5px; /* Add top padding */
+	padding-bottom: 5px; /* Adding bottom padding */
+}
+/* Styles for Headings */
+h1 {
+   font-size: 3em; /* Set font size for h1 */
+}
+h2 {
+   color: #8C3826; /* Set text color for h2 */
+}
+h3, dt {
+    color: #8C3826; /* Set text color for h3 and dt */
+}
+h4 {
+    background-zolor: #D2B48C; /* Set background color for h4 */
+	font-size: 1.2em; /* Set font size for h4 */
+	padding-left: .5em; /* Add left padding */
+	padding-bottom: .25em: /* Add bottom padding */
+}
+/* Styles for Navigation */
+nav {
+    font-weight: bold /* Set font weight */
+	text-align: center; /* Align text to the center */
+	font-size: 1.5em: /* Set font size */
+	padding-top: 5px; /* Adding top padding */
+	padding-bottom: 5px; /* Adding bottom padding */
+}
+nav a {
+    text-decoration: none: /* Remove underline from links */
+}
+/* Styles for Main Content */
+main {
+    display: block; /* Display as blocking element */
+	padding-left: 23m; /* Add left padding */
+	Padding-right: 2em; /* Add right padding */
+	padding-bottom: 2em; /* Add bottom padding */
+}
+/* Styles for Details */
+.details {
+    padding-left: 20%; /* Add left padding */
+	padding-right: 20%; /* Add right padding */
+}
+/* Styles for images */
+img {
+    padding-left: 1opx; /* Add left padding */
+	padding-right: 10px; /* Add right padding */
+}
+/* Styles for Home Hero */
+#homehero {
+    height: 300px; /* Set height */
+	background-image: url(../image/hero.jpg); /* Set background image */
+	background-repeat: no-repeat: /* Prevent background image from repeating */
+	background-size: cover; /* Cover the entier element with the background image */
+}
+/* Styles for the Footer */
+footer {
+    backgroud-color: #D2B48C; /* Set background color */
+	font-size: .60em; /* Set font size */
+	font-style: italic; /* Set font style to italic */
+	text-align: center; /* Align text to the center */
+	padding-bottom: 1em; /* Add bottom padding */
+	border-top: 2px solid #8C3826; /* Add top border */
